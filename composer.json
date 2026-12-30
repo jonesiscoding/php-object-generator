@@ -1,0 +1,25 @@
+{
+    "name": "jonesiscoding/php-generator",
+    "description": "Generator of PHP objects",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "DevCoding\\PhpGenerator\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "AMJones",
+            "email": "am@jonesiscoding.com"
+        }
+    ],
+    "version": "1.0",
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "require": {
+        "nette/php-generator": "^3.0.0",
+        "deviscoding/php-reflection": "dev-main",
+        "swaggest/json-schema": "^0.12.43",
+      "ext-json": "*"
+    }
+}
